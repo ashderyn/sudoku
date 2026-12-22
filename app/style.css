@@ -195,3 +195,71 @@ header h1 {
   padding: 8px;
   border-radius: 6px;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+  body,
+  .cell,
+  .pencil,
+  .pad button {
+    background: #121212;
+  }
+  body,
+  .cell.given {
+    color: #e8e8e8;
+  }
+  .list h2 {
+    color: #999;
+  }
+  .list ul,
+  .list li + li {
+    border-color: #333;
+  }
+  .list li button:active {
+    background: #262626;
+  }
+  .waiting,
+  .marks {
+    color: #aaa;
+  }
+  .grid {
+    border-color: #e8e8e8;
+  }
+  .cell:nth-child(3n):not(:nth-child(9n)) {
+    border-right-color: #e8e8e8;
+  }
+  .cell:nth-child(n + 19):nth-child(-n + 27),
+  .cell:nth-child(n + 46):nth-child(-n + 54) {
+    border-bottom-color: #e8e8e8;
+  }
+  .cell {
+    border-right-color: #444;
+    border-bottom-color: #444;
+    color: #7aa7ff;
+  }
+  .pencil,
+  .pad button {
+    border-color: #444;
+  }
+  .pad button.done {
+    color: #555;
+    border-color: #2a2a2a;
+  }
+  .pencil.on,
+  .pad button.selected,
+  .solved button {
+    background: #2f6fe0;
+    border-color: #2f6fe0;
+    color: #fff;
+  }
+  .pad button.selected.done {
+    background: #2a3d63;
+    border-color: #2a3d63;
+    color: #aaa;
+  }
+  .failure pre {
+    background: #3a1414;
+  }
+}
